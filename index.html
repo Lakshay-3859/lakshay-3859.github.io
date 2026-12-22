@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lakshay Kamboj, backend and security engineer</title>
+<meta name="description" content="Lakshay Kamboj builds backend systems for lending in Java, Node.js, Python and PostgreSQL. Software Security Engineer at Indifi Technologies, Gurugram.">
+<meta property="og:title" content="Lakshay Kamboj, backend and security engineer">
+<meta property="og:description" content="Backend systems for lending: lead allocation, document classification and Aadhaar masking.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2310243E'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23FFC93C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ground:#E4EBF2;--sheet:#F6F9FC;--ink:#10243E;--soft:#465A73;--line:#B9C7D6;--signal:#FFC93C;--teal:#17626B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.0625rem/1.6 "Schibsted Grotesk",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:clamp(20px,4vw,48px)}
+h1,h2,h3,p,ul{margin:0}
+ul{padding:0;list-style:none}
+
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 28px;padding-block:22px}
+.top nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+.top a{padding-block:4px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center;padding-block:clamp(28px,5vw,64px) clamp(56px,8vw,104px)}
+h1{font-weight:800;font-size:clamp(2.9rem,6.6vw,5.4rem);line-height:.95;letter-spacing:-.04em}
+.lede{margin-top:26px;font-size:1.25rem;line-height:1.5;max-width:32em}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:30px}
+.mail{background:var(--ink);color:var(--sheet);padding:12px 20px;text-decoration:none;font-weight:700}
+.mail:hover{background:var(--teal)}
+
+.demo{background:var(--ink);color:var(--sheet);padding:clamp(20px,2.6vw,32px)}
+.demo h2{font-size:1.25rem;line-height:1.3;font-weight:700}
+.demo .note{color:#B7C6D8;font-size:.95rem;margin-top:6px}
+.lanes{margin-top:22px}
+.lane{display:grid;grid-template-columns:8.2em 1fr;gap:14px;align-items:center;padding-block:12px;border-top:1px solid #34496A}
+.lane b{display:block;font-weight:700;line-height:1.25}
+.lane small{color:#B7C6D8;font-size:.875rem}
+.slots{display:flex;gap:8px;flex-wrap:wrap}
+.slot{width:32px;height:32px;border-radius:50%;border:1.5px dashed #5D7497;display:grid;place-items:center;font-size:.85rem;font-weight:700}
+.slot.on{background:var(--signal);border:0;color:var(--ink)}
+.slot.new{animation:land .35s ease-out}
+@keyframes land{from{transform:translateX(-40px) scale(.6)}}
+.log{min-height:3.2em;margin-top:14px;padding-top:14px;border-top:1px solid #34496A;line-height:1.5}
+.rules{display:grid;gap:6px;margin-top:10px}
+.rules label{display:flex;gap:10px;align-items:center;padding-block:3px;cursor:pointer}
+.rules input{width:19px;height:19px;accent-color:var(--signal);flex:none}
+.btns{display:flex;gap:12px;margin-top:18px}
+button{font:inherit;font-weight:700;padding:10px 18px;border:1.5px solid var(--signal);background:var(--signal);color:var(--ink);cursor:pointer}
+button.quiet{background:none;color:var(--sheet);border-color:#5D7497}
+.demo :focus-visible{outline-color:#fff}
+
+.band{background:var(--sheet)}
+section.wrap{padding-block:clamp(56px,7vw,92px)}
+section>h2{font-weight:800;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.1;letter-spacing:-.025em;margin-bottom:34px}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:10px 48px;padding-block:28px;border-top:1px solid var(--line)}
+.row h3{font-size:1.25rem;line-height:1.3;font-weight:700}
+.side{color:var(--soft)}
+.row p,.row li{max-width:42em}
+.row p+p{margin-top:10px}
+.points li{padding-left:22px;position:relative}
+.points li+li{margin-top:8px}
+.points li::before{content:"";position:absolute;left:0;top:.58em;width:9px;height:9px;border-radius:50%;background:var(--teal)}
+.result{font-weight:700}
+.tech{color:var(--soft)}
+footer{background:var(--signal)}
+footer h2{max-width:14em}
+footer .big{font-size:clamp(1.25rem,3.4vw,2.2rem);font-weight:700;overflow-wrap:anywhere}
+footer .links{margin-top:18px}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
+@media (max-width:420px){.lane{grid-template-columns:1fr;gap:8px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.slot.new{animation:none}}
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <span>Gurugram, India</span>
+  <nav aria-label="Sections"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <h1>Lakshay Kamboj</h1>
+    <p class="lede">I build backend systems for lending and review code for security before it ships. I'm a Software Security Engineer at Indifi Technologies, working with Java, Node.js, Python and PostgreSQL.</p>
+    <div class="links">
+      <a class="mail" href="mailto:ihc.lakshay@gmail.com">Email me</a>
+      <a href="https://www.linkedin.com/in/lakshaykamboj/">LinkedIn</a>
+    </div>
+  </div>
+
+  <div class="demo">
+    <h2>Try a small lead allocator</h2>
+    <p class="note">A simplified version of an engine I designed at work. Names and loans here are invented.</p>
+    <div class="lanes" id="lanes"></div>
+    <p class="log" id="log" aria-live="polite">Send a lead to see who gets it, and why.</p>
+    <div class="rules">
+      <label><input type="checkbox" id="limit" checked> Skip coordinators who are full</label>
+      <label><input type="checkbox" id="senior" checked> Loans above ₹20 lakh need a senior</label>
+    </div>
+    <div class="btns"><button id="send">Send a lead</button><button id="reset" class="quiet">Start over</button></div>
+  </div>
+</div>
+
+<div class="band">
+<section class="wrap" id="projects">
+  <h2>Projects</h2>
+  <article class="row">
+    <h3>Lead allocation engine</h3>
+    <div>
+      <p>Distributes loan leads among coordinators using round-robin order, eligibility rules and workload limits, with REST APIs for intake, allocation and tracking.</p>
+      <p class="result">The product team changes the rules from a UI, with no code change or redeployment.</p>
+      <p class="tech">Node.js, Express, PostgreSQL, json-rules-engine</p>
+    </div>
+  </article>
+  <article class="row">
+    <h3>Document classification</h3>
+    <div>
+      <p>A YOLO model trained on a custom dataset that identifies document types from images, served in real time through a Flask API.</p>
+      <p class="result">Paid third-party APIs are now only a fallback, saving lakhs of rupees a month.</p>
+      <p class="tech">Python, YOLO, Flask, OpenCV</p>
+    </div>
+  </article>
+  <article class="row">
+    <h3>Aadhaar masking</h3>
+    <div>
+      <p>Extends the classifier with object detection to find and mask Aadhaar numbers across different document formats.</p>
+      <p class="result">Replaced third-party masking APIs and supports compliance.</p>
+      <p class="tech">Python, YOLO, OpenCV</p>
+    </div>
+  </article>
+  <article class="row">
+    <h3>AI market video generator</h3>
+    <div>
+      <p>Expands a short prompt into a full brief, has an LLM write the script, then passes it to Veo 3 to produce a marketing video.</p>
+      <p class="tech">Python, Flask, Next.js, LLMs, Veo 3</p>
+    </div>
+  </article>
+  <article class="row">
+    <div><h3>Loan lead allocation service</h3><p class="side">In progress</p></div>
+    <div>
+      <p>A Spring Boot REST service that assigns loan leads by eligibility, workload and round-robin order. PostgreSQL holds the core data and MongoDB the allocation audit logs.</p>
+      <p class="tech">Java, Spring Boot, PostgreSQL, MongoDB, JUnit</p>
+    </div>
+  </article>
+</section>
+</div>
+
+<section class="wrap" id="experience">
+  <h2>Experience</h2>
+  <div class="row">
+    <div class="side">December 2025 to present</div>
+    <div><h3>Software Security Engineer, Indifi Technologies</h3>
+      <ul class="points" style="margin-top:12px">
+        <li>Review code before deployment to find and fix vulnerabilities at each release stage.</li>
+        <li>Check backend architecture and data flows against DPDP, DL, IS and ISO requirements.</li>
+        <li>Turn audit requirements into secure patterns that developers can follow.</li>
+      </ul></div>
+  </div>
+  <div class="row">
+    <div class="side">July 2024 to December 2025</div>
+    <div><h3>Software Development Intern, Indifi Technologies</h3>
+      <ul class="points" style="margin-top:12px">
+        <li>Built the document classification and Aadhaar masking systems above.</li>
+        <li>Improved API performance and scalability across Node.js, Express and PostgreSQL services.</li>
+      </ul></div>
+  </div>
+  <div class="row">
+    <div class="side">March to April 2023</div>
+    <div><h3>JPMorgan Chase &amp; Co. virtual experience program</h3>
+      <p style="margin-top:8px">Wrote a Java module that converts customer rewards into multiple formats, using JUnit and test-driven development in a simulated team setting.</p></div>
+  </div>
+</section>
+
+<div class="band">
+<section class="wrap" id="skills">
+  <h2>Skills and education</h2>
+  <div class="row"><h3>Languages</h3><p>Java, JavaScript, Python, SQL</p></div>
+  <div class="row"><h3>Backend and data</h3><p>REST API design, Node.js, Express, Flask, PostgreSQL. Currently learning Spring Boot and MongoDB.</p></div>
+  <div class="row"><h3>Security and testing</h3><p>Secure code review, secure SDLC, JUnit, test-driven development</p></div>
+  <div class="row"><h3>Cloud and AI</h3><p>Google Cloud Platform, YOLO, OpenCV, LLM integration</p></div>
+  <div class="row"><h3>Education</h3><div><p>B.Tech in Computer Science and Engineering, Dronacharya College of Engineering, Gurugram, 2021 to 2025</p><p>Google Cloud Computing Foundations Certificate</p></div></div>
+</section>
+</div>
+</main>
+
+<footer id="contact">
+  <section class="wrap">
+    <h2>Have a backend problem to talk through?</h2>
+    <a class="big" href="mailto:ihc.lakshay@gmail.com">ihc.lakshay@gmail.com</a>
+    <div class="links"><a href="https://www.linkedin.com/in/lakshaykamboj/">LinkedIn</a></div>
+  </section>
+</footer>
+
+<script>
+(function(){
+  var people=[{n:"Asha",r:"Senior",cap:4},{n:"Kabir",r:"Associate",cap:3},{n:"Meera",r:"Associate",cap:5}];
+  var loans=[8,25,12,5,32,15,9,28,6,18,22,11];
+  var $=function(i){return document.getElementById(i)},next,count,fresh;
+  function reset(){people.forEach(function(p){p.leads=[]});next=0;count=0;fresh=null;draw();$("log").textContent="Send a lead to see who gets it, and why."}
+  function draw(){
+    $("lanes").innerHTML=people.map(function(p){
+      var s="",n=Math.max(p.cap,p.leads.length);
+      for(var i=0;i<n;i++){var l=p.leads[i];s+='<span class="slot'+(l?" on":"")+(l&&l===fresh?" new":"")+'">'+(l||"")+"</span>"}
+      return '<div class="lane"><div><b>'+p.n+"</b><small>"+p.r+", limit "+p.cap+'</small></div><div class="slots" role="img" aria-label="'+p.leads.length+' of '+p.cap+' leads">'+s+"</div></div>"}).join("")}
+  function send(){
+    var amt=loans[count%loans.length],id=++count,why=[],pick=-1;
+    for(var i=0;i<people.length;i++){
+      var k=(next+i)%people.length,p=people[k];
+      if($("senior").checked&&amt>20&&p.r!=="Senior"){why.push(p.n+" isn't a senior");continue}
+      if($("limit").checked&&p.leads.length>=p.cap){why.push(p.n+" is full");continue}
+      pick=k;break}
+    var head="Lead "+id+", ₹"+amt+" lakh, ";
+    if(pick<0){fresh=null;$("log").textContent=head+"is waiting: "+why.join(", ")+"."}
+    else{people[pick].leads.push(id);fresh=id;next=(pick+1)%people.length;
+      $("log").textContent=head+"went to "+people[pick].n+(why.length?" because "+why.join(" and ")+".":", who was next in turn.")}
+    draw()}
+  $("send").onclick=send;$("reset").onclick=reset;reset();
+})();
+</script>
+</body>
+</html>
